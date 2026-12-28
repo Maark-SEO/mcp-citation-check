@@ -1,0 +1,20 @@
+{
+  "name": "mcp-citation-check",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Count repeated AI citations and distinct URLs for manual review offline",
+  "type": "commonjs",
+  "main": "citation-check.js",
+  "bin": {
+    "mcp-citation-check": "cli.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "license": "MIT",
+  "homepage": "https://bestseomcp.com/tools/ai-citation-checker/",
+  "repository": "github:Maark-SEO/mcp-citation-check"
+}
